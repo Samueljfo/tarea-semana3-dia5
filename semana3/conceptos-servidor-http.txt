@@ -1,47 +1,47 @@
 Conceptos básicos de servidor y HTTP – Semana 3 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Samuel Fermin
+Fecha: 05/05
+Nombre de la rama: samuel_fermin
 
 Responde con tus propias palabras.
 
 1. ¿Qué es un cliente en la web?
 
-Respuesta:
+Respuesta: Es el dispositivo o aplicación (como tu navegador Chrome, Safari o una app móvil) que solicita información o servicios a través de internet. Es quien "pide" las cosas.
 
 2. ¿Qué es un servidor?
 
-Respuesta:
+Respuesta: Es una computadora potente (o un software) que está siempre encendida esperando peticiones. Su función es "servir" o entregar los datos, archivos o páginas web que los clientes le solicitan.
 
 3. ¿Qué es HTTP explicado de forma sencilla?
 
-Respuesta:
+Respuesta: Es el "lenguaje" o el conjunto de reglas que usan el cliente y el servidor para entenderse. Es como el protocolo de comunicación que define cómo se deben pedir y enviar las cosas.
 
 4. ¿Qué es una request o solicitud?
 
-Respuesta:
+Respuesta: Es el mensaje específico que el cliente envía al servidor diciéndole qué es lo que quiere (por ejemplo: "quiero ver el archivo index.html").
 
 5. ¿Qué es una response o respuesta?
 
-Respuesta:
+Respuesta: Es lo que el servidor le envía de vuelta al cliente después de procesar su solicitud. Puede contener los datos solicitados (como una imagen o texto) o un código de error si algo salió mal.
 
 6. ¿Para qué sirve el método GET?
 
-Respuesta:
+Respuesta: Se usa exclusivamente para solicitar o pedir información al servidor sin modificar nada. Por ejemplo, cuando entras a una URL para leer un artículo.
 
 7. ¿Para qué sirve el método POST?
 
-Respuesta:
+Respuesta: Se utiliza para enviar datos nuevos al servidor con el fin de crear algo o procesar información. Por ejemplo, cuando llenas un formulario de registro o publicas un comentario.
 
 8. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta: Es el comando que ejecuta el script inicial definido en el proyecto para poner en marcha el servidor local, permitiendo que tu computadora empiece a escuchar peticiones en un puerto específico.
 
 9. ¿Qué mensaje viste al abrir http://localhost:3000?
 
-Respuesta:
+Respuesta: 
 
 10. ¿Cómo se relaciona un servidor con una plataforma participativa?
 
-Respuesta:
+Respuesta: El servidor es el motor que permite la participación: recibe las opiniones o votos de los usuarios (POST), los guarda en una base de datos y luego se los muestra a todos los demás usuarios (GET) en tiempo real. Sin servidor, no habría un lugar central donde compartir la información.
